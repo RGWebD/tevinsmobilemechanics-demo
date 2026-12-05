@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /tevinsmobilemechanics-demo/generator/
+Disallow: /tevinsmobilemechanics-demo/brand/
 Sitemap: https://rgwebd.github.io/tevinsmobilemechanics-demo/sitemap.xml

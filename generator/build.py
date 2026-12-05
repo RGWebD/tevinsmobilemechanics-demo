@@ -380,7 +380,7 @@ def build():
     home(); services_hub(); [service(s) for s in SERVICES]; reviews_page(); about(); contact(); agreement(); notfound()
     urls = ["", "services/"] + [f"services/{s['slug']}/" for s in SERVICES] + ["reviews/", "about/", "contact/", "inspection-agreement/"]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{BASE}{u}</loc><lastmod>2026-12-05</lastmod></url>" for u in urls) + "</urlset>\n")
-    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /tevinsmobilemechanics-demo/generator/\nDisallow: /tevinsmobilemechanics-demo/brand/\nSitemap: {BASE}sitemap.xml\n")
     (OUT / "llms.txt").write_text(f"""# {NAME}
 
 > Mobile mechanic in Jacksonville, Florida, open 24 hours a day, 7 days a week. A fully equipped mobile workshop comes to the customer's home, workplace or roadside location. Upfront pricing with no hidden fees and free estimates. Rated {RATING} from {COUNT} Google reviews.
