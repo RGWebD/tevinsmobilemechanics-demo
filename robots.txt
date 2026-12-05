@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rgwebd.github.io/tevinsmobilemechanics-demo/sitemap.xml
